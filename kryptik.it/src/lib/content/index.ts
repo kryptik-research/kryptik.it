@@ -1,6 +1,6 @@
 /**
  * Content barrel export.
- * Import from '$lib/content' to access all site content.
+ * Import from '#lib/content/index.ts' to access all site content.
  */
 
 export { footerLinks, navigation, site } from './site';

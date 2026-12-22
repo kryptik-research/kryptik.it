@@ -1,7 +1,7 @@
 # 1. Use SvelteKit for Website
 
-* Status: accepted
-* Date: 2025-08-31
+- Status: accepted
+- Date: 2025-08-31
 
 ## Context and Problem Statement
 
@@ -9,9 +9,9 @@ We need to build a modern, fast, and maintainable website for Kryptik.it. The we
 
 ## Considered Options
 
-* **SvelteKit:** A full-stack framework built on Svelte. It offers server-side rendering (SSR), static site generation (SSG), and a great developer experience.
-* **Next.js:** A popular React-based framework. It's powerful and has a large ecosystem, but can be complex.
-* **Astro:** A newer framework that focuses on content-heavy websites and ships zero JavaScript by default.
+- **SvelteKit:** A full-stack framework built on Svelte. It offers server-side rendering (SSR), static site generation (SSG), and a great developer experience.
+- **Next.js:** A popular React-based framework. It's powerful and has a large ecosystem, but can be complex.
+- **Astro:** A newer framework that focuses on content-heavy websites and ships zero JavaScript by default.
 
 ## Decision Outcome
 
